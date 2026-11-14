@@ -172,12 +172,19 @@ Permission: `lands.admin.command.rtp`
 
 `/lands unstuck` teleports a player from a claimed chunk to the nearest wilderness location.
 
+Players who are stuck in the wilderness (e.g. in a hole or in powdered snow, if wilderness actions are disabled) are
+teleported to the nearest safe spot in unclaimed chunks around them, with the same checks as `/lands rtp`: they don't
+stand on or in lava, water, magma, powdered snow or similar, and the spot is inside the world border and outside
+protected regions. If there is none, they are teleported to the world spawn.
+
 Configure it in `unstuck`.
 
 Important options:
 
 * `unstuck.unstuck-cooldown_time`: command cooldown.
 * `unstuck.allow-movement`: whether the player may move during teleport preparation.
+* `unstuck.wilderness-spawn`: whether `/lands unstuck` can be used in the wilderness.
+* `unstuck.nearby-min-distance` / `unstuck.nearby-max-distance`: how far away the safe spot nearby is, in blocks. The minimum makes sure players get out of holes. `nearby-max-distance` is at most 128, `0` always uses the world spawn.
 
 # Storage
 
