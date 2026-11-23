@@ -96,7 +96,8 @@ War-related sections include:
 Not every event has a section in the default `events.yml`. To run commands for another event, add a section named
 after its class, for example `WarShieldChangeEvent` (a war shield of a land or nation changes) or
 `MemberHolderRelationRequestEvent` (an alliance request or a request to end being enemies is sent). Both can be
-cancelled.
+cancelled. `LandMemberShipRequestEvent` runs when a player asks to join a land (can be cancelled),
+`LandMemberShipRequestRemoveEvent` when such a request is denied or taken back (`reason` is `DENIED` or `REVOKED`).
 
 With mutual war declarations (wars.yml), `WarDeclareEvent` also runs when a land or nation accepts a declaration by
 declaring back. Then `war_accept` is true, and the attacker of the event is the side that accepts. Check

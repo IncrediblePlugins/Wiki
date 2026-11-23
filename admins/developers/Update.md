@@ -68,3 +68,16 @@ which never matched its event, becomes `MemberHolderLevelChangedEvent` and runs 
 
 `PlayerEvent#getPlayerUID()` and `PlayerNullableEvent#getPlayerUID()` stay (PluginFramework's events need them), but
 are deprecated: use `getPlayerUUID()`.
+
+# Changed in 9.3.0
+
+These changes need no other method, but can break a plugin compiled against an older version:
+
+* `MemberHolderTagChangeEvent#getLandPlayer()` returns `null` when no player sets the tag, e.g. a plugin through
+  `MemberHolder#setTag(null, tag)`. Check it before using it.
+* `TrustResult` has the new value `FAILURE_NOT_OPEN` (accepting a membership request that isn't open anymore). A
+  `switch` over it needs a case or a default for it.
+* `LandCategory#getKey()`, `MemberHolder#setTag`, `getIcon` and `setIcon` and the methods of the membership requests
+  are new in these interfaces. A plugin that implements them itself needs to add them.
+* `LandMemberShipRequest` and `NationMemberShipRequest` extend `MemberShipRequest` now, and `Nation` extends
+  `TaxHolder`.

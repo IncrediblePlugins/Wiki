@@ -90,3 +90,24 @@ LandsIntegration api = LandsIntegration.of(plugin);
    Every change of a war shield calls the cancellable ``WarShieldChangeEvent`` with its reason (the end of a war, a
    declaration, an admin or a plugin through ``MemberHolder#setWarShield``/``addWarshield``). Cancel it to keep the
    shield as it is.
+7. Membership requests\
+   Players can ask to join lands that look for members (``Land#isLookingForMembers()``: the category "members"). Send a
+   request for a player with ``Land#requestMembership(LandPlayer)``, with the same checks as the lands list. If the land
+   accepts requests automatically, the player is trusted right away (``MemberShipRequestResult.SUCCESS_ACCEPTED``).
+    ````java
+    land.requestMembership(landPlayer).thenAccept(result -> {
+        // MemberShipRequestResult.SUCCESS_SENT: the land's members answer it
+    });
+    for (LandMemberShipRequest request : land.getMemberShipRequests()) {
+        request.accept(null); // trusts the player, or request.deny(null)
+    }
+    ````
+   Sending calls the cancellable ``LandMemberShipRequestEvent``, denying or taking a request back the
+   ``LandMemberShipRequestRemoveEvent``. Accepting trusts the player, which calls the ``LandTrustPlayerEvent``.
+8. Members, nations and the bank\
+   Like the relations, these run the checks of the commands and return a result enum. ``Land#leaveNation``,
+   ``Land#declareIndependence``, ``Land#banPlayer(UUID, LandPlayer)``, ``Nation#kickLand`` and
+   ``Nation#setCapital(Land, LandPlayer)`` take the player who does it, or ``null`` for no player. ``Land#leave`` takes
+   the member who leaves, ``Land#deposit``/``withdraw`` an online player whose economy account pays or receives the
+   money. Set the tag, icon and category with ``MemberHolder#setTag``, ``setIcon`` and
+   ``Land#setCategory`` (``LandsIntegration#getLandCategories()``), the vassal tax with ``Nation#setVassalTax``.
