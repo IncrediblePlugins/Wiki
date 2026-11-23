@@ -69,7 +69,7 @@ which never matched its event, becomes `MemberHolderLevelChangedEvent` and runs 
 `PlayerEvent#getPlayerUID()` and `PlayerNullableEvent#getPlayerUID()` stay (PluginFramework's events need them), but
 are deprecated: use `getPlayerUUID()`.
 
-# Changed in 9.3.0
+# Changed in 9.4.0
 
 These changes need no other method, but can break a plugin compiled against an older version:
 
