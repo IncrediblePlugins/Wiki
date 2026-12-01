@@ -16,5 +16,6 @@ Pages:
 | Rules | [Admin Flags](Flags.md) | Admin-only farm flags and the WorldGuard placement flag. |
 | Staff Tools | [Commands](Commands.md) | Admin command reference. |
 | Staff Tools | [Permissions](permissions/Permissions.md) | Command, teleport, bypass, role-setting, and admin permissions. |
+| Developers | [API](developers/API.md) | Using the BetterFarming API from your own plugin: dependency, events and Javadoc. |
 
 Player-facing gameplay explanations are in the [Player Guide](../players/README.md).

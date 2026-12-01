@@ -17,3 +17,6 @@
 ## Staff Tools
 * [Commands](Commands.md)
 * [Permissions](permissions/Permissions.md)
+
+## Developers
+* [API](developers/API.md)
