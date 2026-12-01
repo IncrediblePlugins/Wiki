@@ -14,7 +14,12 @@ BetterFarmingAPI api = BetterFarmingAPI.getInstance();
 
 # Farm IDs
 
-`Farm.getId()` returns a `String` (a ULID), not an `int`. This is a breaking change from earlier versions where farm IDs were incrementing integers - if you stored or compared farm IDs as numbers, update to string handling.
+`Farm.getId()` returns a `ULID` (`me.angeschossen.betterfarming.api.applicationframework.util.ULID`), and `FarmWorld.getFarmById(ULID)` takes one. Earlier versions used `Farm.getFarmId()` and `getFarmById(String)` with the ULID as a `String`, and before that incrementing integers. To store an ID, save `getId().toString()`, and read it back with `ULID.fromString(...)`.
+
+````java
+ULID id = farm.getId();
+Farm sameFarm = farm.getFarmWorld().getFarmById(id);
+````
 
 # Events
 
