@@ -38,7 +38,7 @@ To restore a backup, use `/farm admin database restore <backup> confirm`. On SQL
 
 # Auto-Sell
 
-Players can toggle their own farms to automatically sell harvested items instead of storing them or using a hopper, per farm from the storage menu - see [Farm Types](../config/Farm-Types.md) for the per-item `sell-price` setting that makes an item eligible, and [Admin Flags](Flags.md) for the `AUTO_SELL` toggle permission. Server-wide timing/notification behavior is configured in `config.yml` under `farm.auto-sell`:
+Players can toggle their own farms to automatically sell harvested items instead of storing them or using a hopper, per farm from the storage menu - see [Farm Types](config/Farm-Types.md) for the per-item `sell-price` setting that makes an item eligible, and [Admin Flags](Flags.md) for the `AUTO_SELL` toggle permission. Server-wide timing/notification behavior is configured in `config.yml` under `farm.auto-sell`:
 
 | Setting | Effect |
 | --- | --- |

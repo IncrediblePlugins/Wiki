@@ -1,4 +1,4 @@
-The roles and their flags can be edited in the `roles.yml` file. These flags can't be toggled in game. Setting which role a specific player has on a farm is handled by ChestProtect, not BetterFarming - see [Trust and Roles](../players/Trust-and-Roles.md).
+The roles and their flags can be edited in the `roles.yml` file. These flags can't be toggled in game. Setting which role a specific player has on a farm is handled by ChestProtect, not BetterFarming - see [Trust and Roles](../../players/Trust-and-Roles.md).
 
 * **BLOCK_BREAK**\
 Allow a role to break non-harvestable blocks inside a farm.\

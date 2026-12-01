@@ -203,7 +203,7 @@ hopper:
 
 Instead of storing harvested items or draining them into a hopper, a player can toggle their farm to automatically sell eligible harvested items for currency. This is a per-farm toggle in the storage menu, not a per-type config option - the toggle only appears if at least one of the type's harvest items has a configured `sell-price` (see [Harvestable Blocks](#harvestable-blocks) below).
 
-Auto-sell and hopper output are mutually exclusive per farm - a farm with auto-sell enabled is skipped by the hopper-drain task. How often auto-sell runs and whether owners are notified are configured in `config.yml` under `farm.auto-sell`. See [Admin Flags](../admins/Flags.md) for the `AUTO_SELL` flag and its permission.
+Auto-sell and hopper output are mutually exclusive per farm - a farm with auto-sell enabled is skipped by the hopper-drain task. How often auto-sell runs and whether owners are notified are configured in `config.yml` under `farm.auto-sell`. See [Admin Flags](../Flags.md) for the `AUTO_SELL` flag and its permission.
 
 # Stacking
 
@@ -225,7 +225,7 @@ Placing a compatible farm item (same type, same level) anywhere inside an existi
 
 Fuel isn't separately affected by stacking - because interval scales down while the farm consumes fuel each completed cycle, more frequent (but proportionally cheaper) fuel use roughly cancels out, so a stacked farm runs out of fuel in about the same real time as an unstacked one, just gets far more done in that time.
 
-The main farm menu shows a **Stacked** item with the current/maximum stack amount once stacking is enabled for the server (`config.yml`'s `stacking.merge-radius` above `0`) - see [Farm Menu](../players/Farm-Menu.md).
+The main farm menu shows a **Stacked** item with the current/maximum stack amount once stacking is enabled for the server (`config.yml`'s `stacking.merge-radius` above `0`) - see [Farm Menu](../../players/Farm-Menu.md).
 
 # Recipe
 

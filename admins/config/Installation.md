@@ -20,4 +20,4 @@ BetterFarming can hook into these plugins if they are installed:
 | Hologram plugins | Farm status or fuel display through HolographicDisplays, CMI, or DecentHolograms. |
 | PlaceholderAPI | Farm count, status, and fuel/storage placeholders for use in other plugins. |
 
-Continue with [Configuration](../admins/Configuration.md) after installing.
+Continue with [Configuration](../Configuration.md) after installing.

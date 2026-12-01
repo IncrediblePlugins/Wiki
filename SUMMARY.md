@@ -11,18 +11,18 @@
 
 ## For Admins
 * [Admin Guide](admins/README.md)
-* [Installation](config/Installation.md)
+* [Installation](admins/config/Installation.md)
 * [Configuration](admins/Configuration.md)
-* [Farm Types](config/Farm-Types.md)
+* [Farm Types](admins/config/Farm-Types.md)
 * [Limits](admins/Limits.md)
-* [Roles & Flags](config/Role-Flags.md)
+* [Roles & Flags](admins/config/Role-Flags.md)
 * [Admin Flags](admins/Flags.md)
 * [Commands](admins/Commands.md)
-* [Permissions](permissions/Permissions.md)
+* [Permissions](admins/permissions/Permissions.md)
 * [GUI Menus](https://wiki.incredibleplugins.com/general/gui-menus/gui-menus)
 * [Bedrock Forms](https://wiki.incredibleplugins.com/general/gui-menus/bedrock-forms)
 * [Messages](https://wiki.incredibleplugins.com/general/messages-and-config/messages)
 * [Translations](https://wiki.incredibleplugins.com/general/messages-and-config/translations)
 
 ## Developers
-* [API](developers/API.md)
+* [API](admins/developers/API.md)

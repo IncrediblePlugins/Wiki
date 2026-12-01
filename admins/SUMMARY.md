@@ -3,17 +3,17 @@
 * [Admin Guide](README.md)
 
 ## Setup
-* [Installation](../config/Installation.md)
+* [Installation](config/Installation.md)
 * [Configuration](Configuration.md)
 
 ## Gameplay
-* [Farm Types](../config/Farm-Types.md)
+* [Farm Types](config/Farm-Types.md)
 * [Limits](Limits.md)
 
 ## Rules
-* [Roles and Role Flags](../config/Role-Flags.md)
+* [Roles and Role Flags](config/Role-Flags.md)
 * [Admin Flags](Flags.md)
 
 ## Staff Tools
 * [Commands](Commands.md)
-* [Permissions](../permissions/Permissions.md)
+* [Permissions](permissions/Permissions.md)

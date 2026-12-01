@@ -28,6 +28,6 @@ All `/farm admin ...` commands require `betterfarming.admin.command` and then th
 
 # Notes
 
-Farms have one combined level (radius, growth interval, and storage capacity together) - see [Farm Types](../config/Farm-Types.md#levels). `/farm admin give`'s optional `[level]` argument picks that single combined level, not a per-attribute value.
+Farms have one combined level (radius, growth interval, and storage capacity together) - see [Farm Types](config/Farm-Types.md#levels). `/farm admin give`'s optional `[level]` argument picks that single combined level, not a per-attribute value.
 
 There is no separate "set owner" option - `/farm admin give` always gives an item with the target player stored as its owner.
