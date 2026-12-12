@@ -56,6 +56,15 @@ LandsIntegration api = LandsIntegration.of(plugin);
         .setIcon(itemstack)
         .setDescription(description);
     ````
+   The ``FlagTarget`` sets who changes the flag and which land types it applies to: ``PLAYER`` flags are changed by
+   members on every land type, ``ADMIN`` flags by members of admin lands (server staff also see them on other lands),
+   ``SYSTEM`` flags in no menu. Change that with ``setEditor(FlagEditor)`` and ``setLandTypes(LandType...)`` (9.4.0+).
+   ``FlagEditor.STAFF`` moves a natural flag into the admin settings menu, which only server staff open:
+    ````java
+    NaturalFlag.of(api, FlagTarget.PLAYER, "flag_name")
+        .setEditor(FlagEditor.STAFF)
+        .setLandTypes(LandType.LAND);
+    ````
 4. Creating sub areas\
    Like lands (``Land.of(...)``), nations and roles, sub areas are created with a factory method: ``LandArea.of(...)``.
    The region between both corners must be inside claims of the land and must not overlap another sub area.

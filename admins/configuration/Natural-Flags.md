@@ -4,6 +4,8 @@ Natural flags control land behavior that is not tied to a player role, such as m
 
 Players can toggle visible natural flags in their land menu if they have the matching `lands.setting.<flag>` permission and a role that can edit land settings. Server admins can also edit them from `/lands admin menu` for wilderness settings.
 
+The natural flags of the land menu are those of the whole land (the default area). Subareas have their own natural flags, which are set in the area menu.
+
 # Configuration
 
 Natural flags are configured in `config.yml` under `chunk.land-flags`.
@@ -52,16 +54,28 @@ Required permissions:
 | `BLOCK_SPREADING` | Whether spreading blocks, such as amethyst, can spread in the land. | `lands.setting.block_spreading` |
 | `COPPER_GOLEM` | Whether copper golems from other areas can sort chests in this area. | `lands.setting.copper_golem` |
 
-# System and Admin Natural Flags
+# Admin Settings
 
-These flags exist in source too, but they are not normal player-facing natural flags. Use them only when you intentionally expose them or manage them as an admin.
+Some natural flags are only changed by server staff. Staff (players with `lands.admin.command.edit`) find them in the **Admin Settings** item of the land menu, and of the area menu for a subarea. Other players, also members of admin lands, don't see this item. Changing a setting also needs its toggle permission.
+
+| Flag | Lands | What it controls | Toggle permission |
+| --- | --- | --- | --- |
+| `PEACEFUL` | Player lands | Keeps the land out of wars. | `lands.setting.peaceful` |
+| `EXPIRATION_SHIELD` | Player lands | Keeps the land when its players are inactive: it isn't deleted, sold or handed to a member. | `lands.setting.expiration_shield` |
+| `LISTED` | Admin lands | Shows the admin land in `/lands list`, in front of the ranking and without a rank. If it's the capital of a nation, the nation is shown in `/nations list` too. Off by default. | `lands.setting.listed` |
+
+These settings apply to the whole land, so the admin settings of a subarea only list settings of other plugins that apply in subareas. They aren't shown in the wilderness menu of `/lands admin menu`, where they would do nothing.
+
+Nations whose capital is an admin land don't take a place in the nation rankings.
+
+# System Natural Flags
+
+These flags are stored as natural flags, but changed elsewhere, never in a flag menu.
 
 | Flag | What it controls | Toggle permission |
 | --- | --- | --- |
 | `TITLE_HIDE` | Hides land enter and leave title messages for the land. | `lands.setting.title_hide` |
 | `REQUEST_ACCEPT` | Automatically accepts land join requests. | `lands.setting.request_accept` |
-| `EXPIRATION_SHIELD` | Prevents the land from being removed by expiration. | `lands.setting.expiration_shield` |
-| `PEACEFUL` | Prevents the land from taking part in wars. | `lands.setting.peaceful` |
 
 # War Interaction
 

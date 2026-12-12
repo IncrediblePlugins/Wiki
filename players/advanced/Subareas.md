@@ -6,7 +6,7 @@ Subareas are smaller areas inside a land.
 
 Unlike normal claims, subareas are based on blocks, not chunks. This means a subarea can cover only part of a chunk and can have its own height range.
 
-Each land also has a default area. The default area is everything in the land that is not inside a subarea.
+Each land also has a default area. The default area is everything in the land that is not inside a subarea. Menus call it "Whole land" (the name depends on the server language).
 
 # What Subareas Are For
 
@@ -44,11 +44,13 @@ Use `/trust <player> <area>` (or `/lands area <area> member trust <player>`) to 
 
 To remove them from that area, use `/untrust <player> <area>`.
 
-In commands, type an area name without spaces: an area named "My Farm" is `MyFarm`. This also applies to the default area, whose name depends on the server language (e.g. `Pardéfaut` for "Par défaut"). Tab completion shows the names this way.
+In commands, type an area name without spaces: an area named "My Farm" is `MyFarm`. This also applies to the default area, whose name depends on the server language (e.g. `Wholeland` for "Whole land", `Terrainentier` for "Terrain entier"). Tab completion shows the names this way.
 
 # Area Roles and Flags
 
 Each subarea can have its own roles and flags. Open the area menu to decide what players can do there.
+
+A new subarea starts with the roles of the whole land. After that, its roles, natural flags and taxes are its own: changing them in the land menu doesn't change them in the subarea.
 
 This is useful when one player should build in a farm but not open storage, or when a tenant should only control their rented room.
 
