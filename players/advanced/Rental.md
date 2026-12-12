@@ -10,7 +10,8 @@ Some servers put the lands of inactive owners up for sale. They're listed with w
 
 # Rent an Area
 
-Click the rent sign or hologram.
+Click the rent sign or hologram, or stand inside the area and use `/lands rental rent`. The command shows the cost
+and the rent period and asks you to confirm first.
 
 Click it again to extend the rental time. You can only extend up to the maximum time set by the owner.
 
