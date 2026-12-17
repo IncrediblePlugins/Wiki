@@ -53,7 +53,7 @@ Be careful with `addrole`: player-created lands can rename roles, so running it 
 | `INTERACT_GENERAL` | Use interactions not covered by a more specific interaction flag. | `lands.role.setting.interact_general` | `lands.bypass.interact_general` | `lands.bypass.wilderness.interact_general` |
 | `INTERACT_MECHANISM` | Use redstone, levers, pressure plates, and similar blocks. | `lands.role.setting.interact_mechanism` | `lands.bypass.interact_mechanism` | `lands.bypass.wilderness.interact_mechanism` |
 | `INTERACT_CONTAINER` | Open containers such as chests. | `lands.role.setting.interact_container` | `lands.bypass.interact_container` | `lands.bypass.wilderness.interact_container` |
-| `INTERACT_DOOR` | Open and close doors. | `lands.role.setting.interact_door` | `lands.bypass.interact_door` | `lands.bypass.wilderness.interact_door` |
+| `INTERACT_DOOR` | Open and close doors and fence gates. | `lands.role.setting.interact_door` | `lands.bypass.interact_door` | `lands.bypass.wilderness.interact_door` |
 | `INTERACT_TRAPDOOR` | Open and close trapdoors. | `lands.role.setting.interact_trapdoor` | `lands.bypass.interact_trapdoor` | `lands.bypass.wilderness.interact_trapdoor` |
 | `INTERACT_VILLAGER` | Trade with villagers. | `lands.role.setting.interact_villager` | `lands.bypass.interact_villager` | `lands.bypass.wilderness.interact_villager` |
 | `FLY` | Fly in the area if flight control is enabled in config. | `lands.role.setting.fly` | `lands.bypass.fly` | `lands.bypass.wilderness.fly` |
