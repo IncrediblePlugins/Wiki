@@ -74,7 +74,7 @@ Land banks are configured in `land.bank`.
 Important options:
 
 * `land.bank.enabled_13`: enables land banks and the `/lands bank deposit`, `/lands bank withdraw`, and `/lands bank balance` commands.
-* `land.bank.max-balance`: maximum money a land can hold. `0` disables the cap.
+* `land.bank.max-balance`: maximum money a land (or nation) bank can hold. `0` disables the cap. Players can't deposit more than that. Income that doesn't fit into a full bank (taxes, rent, teleport fees, nation taxes, war loot, refunds) goes to the land owner or nation leader instead, and the land or nation gets an inbox message when its bank becomes full.
 * `land.bank.fallback-personal`: lets Lands use the player's personal balance if the land bank cannot pay an action.
 
 Useful commands:
