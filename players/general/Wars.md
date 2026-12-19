@@ -56,7 +56,9 @@ Read [War Modes and Goals](War-Modes-and-Goals.md) for what each mode and goal d
 
 **Mutual declarations.** Some servers require the defender to accept first. The defender accepts by
 running `/lands war declare <attacker>`, or refuses with `/lands war decline`. Preparation
-time only begins once they accept.
+time only begins once they accept. Until then, the attacker can withdraw the request with the same
+command. Both also have a button for it in the war menu (`/lands war menu`, or the war button of the
+land or nation menu).
 
 # 4. Preparation Time
 

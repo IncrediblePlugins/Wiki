@@ -106,7 +106,7 @@ Some commands only exist if your server enabled that feature. Your server may al
 | `/lands war spawn` | Teleports near the enemy side during war. |
 | `/lands war koth set` | Places (or moves) your King of the Hill point during a KoTH (Player Lands) war's preparation. |
 | `/lands war independence` | Declares an independence war to break free from the nation your land is a vassal of. |
-| `/lands war decline` | Denies a mutual war request. |
+| `/lands war decline` | Denies a mutual war request, or withdraws the one you sent. |
 
 # Nations Commands
 
@@ -136,4 +136,4 @@ through the rest of `/nations ...`, acting on your edit land's nation.
 | `/nations war info captureflag` | Shows the capture flag recipe or capture flag information. |
 | `/nations war spawn` | Teleports near the enemy side during war. |
 | `/nations war koth set` | Places (or moves) your King of the Hill point during a KoTH (Player Lands) war's preparation. |
-| `/nations war decline` | Denies a mutual war request. |
+| `/nations war decline` | Denies a mutual war request, or withdraws the one you sent. |
