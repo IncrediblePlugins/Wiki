@@ -52,7 +52,7 @@ Required permissions:
 | `SNOW_MELT` | Whether snow and ice can melt. | `lands.setting.snow_melt` |
 | `WITHER_ATTACK_ANIMAL` | Whether withers can damage animals. | `lands.setting.wither_attack_animal` |
 | `BLOCK_SPREADING` | Whether spreading blocks, such as amethyst, can spread in the land. | `lands.setting.block_spreading` |
-| `COPPER_GOLEM` | Whether copper golems from other areas can sort chests in this area. | `lands.setting.copper_golem` |
+| `COPPER_GOLEM` | Whether copper golems from other areas of the land can sort chests in this area. Only applies to golems made without a player (e.g. by a dispenser): a golem built by a player can use every container that player may open. | `lands.setting.copper_golem` |
 
 # Admin Settings
 
