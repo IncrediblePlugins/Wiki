@@ -66,6 +66,7 @@ Be careful with `addrole`: player-created lands can rename roles, so running it 
 | `TRAMPLE_FARMLAND` | Trample farmland. | `lands.role.setting.trample_farmland` | `lands.bypass.trample_farmland` | `lands.bypass.wilderness.trample_farmland` |
 | `HARVEST` | Harvest crops. | `lands.role.setting.harvest` | `lands.bypass.harvest` | `lands.bypass.wilderness.harvest` |
 | `SHEAR` | Shear animals. | `lands.role.setting.shear` | `lands.bypass.shear` | `lands.bypass.wilderness.shear` |
+| `EGG_USE` | Hatch chickens from thrown eggs and use spawn eggs. Changing a spawner with a spawn egg also needs `BLOCK_PLACE`. | `lands.role.setting.egg_use` | `lands.bypass.egg_use` | `lands.bypass.wilderness.egg_use` |
 | `PLANT` | Plant crops and saplings. | `lands.role.setting.plant` | `lands.bypass.plant` | `lands.bypass.wilderness.plant` |
 | `WIND_BURST` | Use wind charges and maces with Wind Burst. | `lands.role.setting.wind_burst` | `lands.bypass.wind_burst` | `lands.bypass.wilderness.wind_burst` |
 | `NO_DAMAGE` | Makes players with the role immune to damage. This flag targets admin use and is hidden by default. | `lands.role.setting.no_damage` | `lands.bypass.no_damage` | `lands.bypass.wilderness.no_damage` |
