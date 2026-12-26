@@ -27,7 +27,7 @@ Members of a role can use `/config` without the Discord permission Administrator
 * `linking_groups`, as it gives ingame groups to players
 * ticket types with their fields, options, reasons and predefined info
 
-The bot gives the roles of `linking_roles` and `banned_role` to players. Everyone except the owner of the Discord server can only choose roles that aren't higher than their own highest role. Members who aren't administrators also can't choose roles with the permission Administrator or the role of `administrator_role`.
+The bot gives the roles of `linking_roles` and `banned_role` to players. Everyone except the owner of the Discord server can only choose roles that aren't higher than their own highest role. Members who aren't administrators also can't choose roles with the permission Administrator, the role of `administrator_role` or roles used in `linking_groups`.
 
 1. Execute ``/config set administrator_role role:<role>``.
 2. Discord hides `/config` from everyone who isn't an administrator. Open the settings of your Discord server, then `Integrations`, select your bot, select `/config` and add the role there.
