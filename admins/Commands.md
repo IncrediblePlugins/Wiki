@@ -11,8 +11,8 @@ Most `/discordbridge admin` subcommands use the permission format `discordbridge
 | `/discordbridge admin reload` | Reloads configuration and messages. Options marked as requiring restart still need a restart. | `discordbridge.admin.command.reload` |
 | `/discordbridge admin about` | Shows plugin information. | `discordbridge.admin.command.about` |
 | `/discordbridge admin modules` | Lists enabled DiscordBridge modules. | `discordbridge.admin.command.modules` |
-| `/discordbridge admin database backup` | Creates a backup of the database in the folder DiscordBridge/Backups. | `discordbridge.admin.command.database` |
-| `/discordbridge admin database restore <backup>` | Replaces all data with a backup and restarts the server. With MySQL and MariaDB, the database has to be empty. | `discordbridge.admin.command.database` |
+| `/discordbridge admin database backup` | Creates a backup of the database in the folder DiscordBridge/Backups. | `discordbridge.admin.command` |
+| `/discordbridge admin database restore <backup>` | Replaces all data with a backup and restarts the server. With MySQL and MariaDB, the database has to be empty. | `discordbridge.admin.command` |
 
 Backups are also created every day and before an update. Change the time and how many are kept at `database.backup` in config.yml.
 
