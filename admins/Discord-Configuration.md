@@ -26,6 +26,8 @@ List values are managed with their own command groups:
 | `administrator_role` | `/config set administrator_role role:<role>` | Allows members with this role to configure the Discord bot. Discord administrators can configure it as well. |
 | `chat_channel` | `/config set chat_channel textchannel:<channel>` | Channel used by the chat module for Discord-to-Minecraft and Minecraft-to-Discord chat. |
 | `event_channel` | `/config set event_channel textchannel:<channel>` | Channel used by the events module for server and player event messages. |
+| `player_count_channel` | `/config set player_count_channel textchannel:<channel>` | Channel whose name shows the amount of online players. |
+| `console_channel` | `/config set console_channel textchannel:<channel>` | Private channel for the log of the Minecraft server. |
 
 # Linking Settings
 
@@ -35,6 +37,7 @@ List values are managed with their own command groups:
 | `linking_roles` | `/config linking_roles add ingame_permission:<permission> discord_role:<role>` | Gives Discord roles to linked players based on in-game permissions. |
 | `linking_groups` | `/config linking_groups add discord_role:<role> ingame_group:<group>` | Gives LuckPerms groups in Minecraft based on Discord roles. |
 | `linking_name_sync_ignore_roles` | `/config linking_name_sync_ignore_roles add role:<role>` | Excludes members with these roles from Discord nickname sync. |
+| `banned_role` | `/config set banned_role role:<role>` | Role that linked players have while they're banned in-game. |
 
 Use the matching `remove` subcommand to remove entries from these lists.
 

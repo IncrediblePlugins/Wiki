@@ -14,6 +14,14 @@ Allows players to link their Minecraft and Discord accounts.
 
 You can exclude users from name sync with ``/config linking_name_sync_ignore_roles add role:<role>`` in the Discord server. If a user has any of these roles, their nickname won't be synchronized with the in-game player.
 
+## Role for Banned Players
+
+Linked players can have a Discord role while they're banned in-game. Set it with ``/config set banned_role role:<role>`` in the Discord server.
+
+* Use a role only for this: DiscordBridge removes it from all linked players who aren't banned.
+* The bot needs the permission Manage Roles, and its own role has to be above this one.
+* The ban list of the Minecraft server that runs the bot is used, and checked every minute. Bans of plugins that have their own ban list aren't recognized.
+
 # Minecraft Commands
 
 | Command | What it does | Permission |

@@ -13,11 +13,32 @@ You can click on the images to make them larger.
    ![Intents](https://i.imgur.com/GhPA0So.png)
 3. Required scopes: ``applications.command, bot``\
    ![Scopes](https://i.imgur.com/N7UdnBY.png)
-4. The bot needs the following bot permissions: Manage Channels, Manage Webhooks, Read Messages/View Channels, Send Messages, Manage Messages, Embed Links, Attach Files, Read Message History, Add Reactions\
+4. The bot needs the following bot permissions: Manage Channels, Manage Roles, Manage Webhooks, Read Messages/View Channels, Send Messages, Manage Messages, Embed Links, Attach Files, Read Message History, Add Reactions\
    ![Permissions](https://i.imgur.com/RjCCYCK.png)\
-   Alternatively you can use the following URL to add the bot with the required permissions. Replace ``CLIENT_ID`` with your bot's client ID: [Invite Link](https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2684480592&scope=bot+applications.commands)
+   Alternatively you can use the following URL to add the bot with the required permissions. Replace ``CLIENT_ID`` with your bot's client ID: [Invite Link](https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2952916048&scope=bot+applications.commands)
 5. Copy the bot token and paste it at the ``token`` option in DiscordBridge/Modules/bot.yml.
 6. Restart the server. Slash commands are registered after the bot logs in.
+
+# Status
+
+Edit `general.status` in DiscordBridge/Modules/bot.yml to choose how Discord displays the status of the bot: `CUSTOM` (only the text), `PLAYING`, `WATCHING` or `LISTENING`. The text is the option `status` in DiscordBridge/Locale/en-US_discord.yml. It can contain PlaceholderAPI placeholders, and `{online}` and `{max}` for the players of all your servers.
+
+# Player Count Channel
+
+Shows the amount of online players in the name of a text channel.
+
+1. Execute ``/config set player_count_channel textchannel:<channel>`` in your Discord server. The current name of the channel is replaced.
+2. Optional: Edit `player-count` in DiscordBridge/Modules/bot.yml to change the name and how often it's updated. Discord only allows two renames in 10 minutes, so 5 minutes is the minimum.
+
+The bot needs the permission Manage Channels.
+
+# Console Channel
+
+Sends the log of the Minecraft server that runs the bot to a text channel. It's not possible to execute commands from there.
+
+1. Create a channel that only your team can see. The log can contain IP addresses, private messages and the codes for linking an account.
+2. Execute ``/config set console_channel textchannel:<channel>`` in your Discord server.
+3. Optional: Edit `console` in DiscordBridge/Modules/bot.yml. By default, only warnings and errors are sent.
 
 # Multiple Servers
 
