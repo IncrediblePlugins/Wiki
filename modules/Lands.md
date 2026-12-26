@@ -26,7 +26,7 @@ You must replace `broadcast_category` with a broadcast category.
 
 * Trusted players with a linked account can see the channels. Members of a land can also see the channels of its nation.
 * Messages are forwarded between the channel and the land or nation chat ingame.
-* New messages of the inbox are sent to the channel. Important ones mention everyone who is online there (`@here`), which only notifies them if the bot has the permission Mention Everyone. The texts can be changed at `lands.inbox` in DiscordBridge/Locale/en-US_discord.yml.
+* New messages of the inbox are sent to the channel. Important ones mention everyone who is online there (`@here`), which only notifies them if the bot has the permission Mention Everyone. The texts can be changed at `lands.command.inbox` in DiscordBridge/Locale/en-US_discord.yml.
 
 # Discord Commands
 

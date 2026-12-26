@@ -10,7 +10,7 @@ If you run multiple instances of DiscordBridge, Redis is recommended. Redis lets
 
 You can also run a separate bot instance on each server if you cannot use Redis. Redis is optional, but recommended for network setups.
 
-All instances of a network need the same MySQL or MariaDB database with the same `table-prefix`, so linked accounts are known on every server.
+All instances of a network need the same MySQL or MariaDB database with the same `table-prefix`, so linked accounts are shared. Without Redis, the other servers only know a new link after a restart, so use Redis if a linked account is required to join.
 
 Each instance needs its own `database.redis.server-name`. The name is also used in event messages, even without Redis. If you copy the same config.yml to all servers, set the name and `master` in DiscordBridge/server-name.yml instead.
 
