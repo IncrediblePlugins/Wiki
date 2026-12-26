@@ -17,7 +17,7 @@ Each instance needs its own `database.redis.server-name`. The name is also used 
 # Requirements
 
 * Java 25 or newer
-* Paper or Folia for Minecraft 26.1 or newer
+* Spigot, Paper or Folia for Minecraft 26.1 or newer
 * A Discord bot, which you can create for free: see [Bot](../modules/Bot.md)
 
 DiscordBridge uses SQLite by default. MySQL and MariaDB are supported as well, see `database` in config.yml.
