@@ -45,7 +45,7 @@ Discord slash commands use Discord permissions and DiscordBridge's Discord-side 
 
 | Access | How to configure it |
 | --- | --- |
-| Bot configuration | Give the member the Discord permission Administrator. |
+| Bot configuration | Give the member the Discord permission Administrator, or [allow a role](../admins/Discord-Configuration.md#allow-a-role). |
 | Ticket staff | Set `tickets_role_support` with `/config set tickets_role_support role:<role>`. |
 | Account linking limit | Add roles with `/config linking_allowed_roles add role:<role>`, or leave the list empty to allow all Discord members to link. |
 | Lands channel management | The linked Minecraft account must own the land or nation, unless the Discord member has administrator permission. |

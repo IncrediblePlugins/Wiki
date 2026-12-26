@@ -2,7 +2,7 @@
 
 DiscordBridge stores per-Discord-server settings through the Discord `/config` command.
 
-Run these commands inside your Discord server, not in DMs. They require the Discord permission Administrator. Use Discord's autocomplete after `/config set` to select the exact key and value type.
+Run these commands inside your Discord server, not in DMs. They require the Discord permission Administrator, or a [role that you allow](#allow-a-role). Use Discord's autocomplete after `/config set` to select the exact key and value type.
 
 Non-list values are set with `/config set <setting> <value-option>`. For example:
 
@@ -18,6 +18,19 @@ List values are managed with their own command groups:
 /config linking_allowed_roles add role:@Member
 /config linking_allowed_roles remove role:@Member
 ```
+
+# Allow a Role
+
+Members of a role can use `/config` without the Discord permission Administrator. These settings stay limited to administrators:
+
+* `administrator_role`
+* `linking_groups`, as it gives ingame groups to players
+* ticket types with their fields, options, reasons and predefined info
+
+The bot gives the roles of `linking_roles` and `banned_role` to players. Everyone except the owner of the Discord server can only choose roles that aren't higher than their own highest role. Members who aren't administrators also can't choose roles with the permission Administrator or the role of `administrator_role`.
+
+1. Execute ``/config set administrator_role role:<role>``.
+2. Discord hides `/config` from everyone who isn't an administrator. Open the settings of your Discord server, then `Integrations`, select your bot, select `/config` and add the role there.
 
 # Core Settings
 
