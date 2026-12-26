@@ -18,14 +18,14 @@ Backups are also created every day and before an update. Change the time and how
 
 ## Restore a Backup
 
-With SQLite, execute the command. The previous database file is kept.
+With SQLite, execute the command and confirm it. The previous database file is kept.
 
 With MySQL and MariaDB, a backup is only restored into an empty database, so nothing is overwritten by accident:
 
 1. Stop all Minecraft servers that use this database.
 2. Rename the tables of DiscordBridge, or delete them if you don't need them anymore. They start with `discordbridge_`, unless you changed `table-prefix` in config.yml.
 3. Start one server. DiscordBridge creates new tables.
-4. Execute `/discordbridge admin database restore <backup>` on it. The server restarts.
+4. Execute `/discordbridge admin database restore <backup>` on it, and repeat the command with `confirm` as shown in the chat. The server restarts afterwards.
 5. Start the other servers.
 
 The `/discord` alias may also be available, depending on your server setup.
