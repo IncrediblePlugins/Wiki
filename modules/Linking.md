@@ -48,7 +48,7 @@ Linked players can have a Discord role while they're banned in-game. Set it with
 
 `/discordbridge account admin migrate discordsrv`\
 Migrates linked accounts from DiscordSRV.\
-_Permission: discordbridge.admin.command.account.admin.migrate_
+_Permission: discordbridge.admin.command and discordbridge.admin.command.migrate_
 
 # Player Guide
 

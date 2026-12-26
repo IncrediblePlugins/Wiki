@@ -37,6 +37,10 @@ Values can be removed by executing ``/config set <option>`` without the value.
   Create or update fields that a user has to fill out when submitting a ticket of this type.
 * ``/config field delete``\
   Delete a field from a ticket type.
+* Optional: ``/config option create``\
+  Add an option to a field. A field with options is a selection menu instead of a text input. How many options can be chosen is defined by `max_selections` of ``/config field upsert``.
+* Optional: ``/config option delete``\
+  Delete an option from a field.
 * Optional: ``/config info create``\
   Allows you to predefine info to request in some cases after the ticket was created.
 * Optional: ``/config info delete``\
@@ -52,6 +56,26 @@ Values can be removed by executing ``/config set <option>`` without the value.
   Sends a message in a channel where they can create tickets. Only one channel can be set.
 
 Set this after creating ticket types, so the creation message includes all ticket options.
+
+Discord only allows five fields per form.
+
+## Limit Links
+
+* Optional: ``/config link_allowlist add domain:<domain>``\
+  Messages in tickets that contain a link to another domain are removed. Without an entry, all links are allowed. Members with the Discord permission Manage Messages can always send links.
+
+# Ticket Buttons
+
+The first message of a ticket has buttons to work on it.
+
+| Button | What it does | Who can use it |
+| --- | --- | --- |
+| Close | Closes the ticket and asks for a reason. It can be opened again. | Everyone in the ticket |
+| Assign | Assigns the ticket to yourself. | Support role |
+| Request Info | Asks the submitter for more information. | Support role |
+| Details | Sends you a file with the form and the messages of the ticket. | Support role |
+
+A closed ticket has buttons to open it again or to delete it.
 
 # Ticket Commands
 

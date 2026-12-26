@@ -22,7 +22,7 @@ on multiple servers, and you want to display combined or information about speci
 
 #### Format
 The format is always as follows: `%discordbridge_server_<server>_<placeholder>`\
-You need to replace ``<server>`` with the name of the server given in the Redis section of the config or in the ``server-name.txt`` file in the DiscordBridge plugin folder.
+You need to replace ``<server>`` with the name of the server given in the Redis section of the config or in the ``server-name.yml`` file in the DiscordBridge plugin folder.
 You can use ``total`` as the server name to display information for all servers combined, such as the player count on all servers combined.
 The ``<placeholder>`` argument needs to be replaced with the specific placeholder.
 

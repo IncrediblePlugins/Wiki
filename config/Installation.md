@@ -10,6 +10,16 @@ If you run multiple instances of DiscordBridge, Redis is recommended. Redis lets
 
 You can also run a separate bot instance on each server if you cannot use Redis. Redis is optional, but recommended for network setups.
 
+Each instance needs its own `database.redis.server-name`. If you copy the same config.yml to all servers, set the name and `master` in DiscordBridge/server-name.yml instead.
+
+# Requirements
+
+* Java 25 or newer
+* Paper or Folia for Minecraft 26.1 or newer
+* A Discord bot, which you can create for free: see [Bot](../modules/Bot.md)
+
+DiscordBridge uses SQLite by default. MySQL and MariaDB are supported as well, see `database` in config.yml.
+
 # Instance Setup
 
 1. Place the downloaded plugin file in the plugins folder of your server.

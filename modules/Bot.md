@@ -24,6 +24,8 @@ You can click on the images to make them larger.
 
 Edit `general.status` in DiscordBridge/Modules/bot.yml to choose how Discord displays the status of the bot: `CUSTOM` (only the text), `PLAYING`, `WATCHING` or `LISTENING`. The text is the option `status` in DiscordBridge/Locale/en-US_discord.yml. It can contain PlaceholderAPI placeholders, and `{online}` and `{max}` for the players of all your servers.
 
+If you use [Lands](Lands.md), new Lands announcements are shown as the status for a few minutes. Disable `general.status.lands-announcement` if you don't want this.
+
 # Player Count Channel
 
 Shows the amount of online players in the name of a text channel.

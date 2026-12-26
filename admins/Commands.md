@@ -4,15 +4,15 @@ Admin commands are for server staff. Do not give these permissions to regular pl
 
 # Minecraft Admin Commands
 
-Most `/discordbridge admin` subcommands use the permission format `discordbridge.admin.command.<subcommand>`.
+All of them also require `discordbridge.admin.command`.
 
 | Command | What it does | Permission |
 | --- | --- | --- |
 | `/discordbridge admin reload` | Reloads configuration and messages. Options marked as requiring restart still need a restart. | `discordbridge.admin.command.reload` |
 | `/discordbridge admin about` | Shows plugin information. | `discordbridge.admin.command.about` |
 | `/discordbridge admin modules` | Lists enabled DiscordBridge modules. | `discordbridge.admin.command.modules` |
-| `/discordbridge admin database backup` | Creates a backup of the database in the folder DiscordBridge/Data/Backups. | `discordbridge.admin.command` |
-| `/discordbridge admin database restore <backup>` | Replaces all data with a backup and restarts the server. With MySQL and MariaDB, the database has to be empty. | `discordbridge.admin.command` |
+| `/discordbridge admin database backup` | Creates a backup of the database in the folder DiscordBridge/Data/Backups. | `discordbridge.admin.command.database` and `discordbridge.admin.command.database.backup` |
+| `/discordbridge admin database restore <backup>` | Replaces all data with a backup and restarts the server. With MySQL and MariaDB, the database has to be empty. | `discordbridge.admin.command.database` and `discordbridge.admin.command.database.restore` |
 
 Backups are also created every day and before an update. Change the time and how many are kept at `database.backup` in config.yml.
 
@@ -34,7 +34,7 @@ The `/discord` alias may also be available, depending on your server setup.
 
 | Command | What it does | Permission |
 | --- | --- | --- |
-| `/discordbridge account admin migrate discordsrv` | Migrates linked accounts from DiscordSRV. | `discordbridge.admin.command.account.admin.migrate` |
+| `/discordbridge account admin migrate discordsrv` | Migrates linked accounts from DiscordSRV. | `discordbridge.admin.command` and `discordbridge.admin.command.migrate` |
 
 Run migrations when the linking module is enabled and the source plugin is installed and up to date.
 
@@ -49,6 +49,8 @@ Discord settings are managed with the `/config` slash command in Discord.
 | `/config <collection-setting> add/remove ...` | Adds or removes list entries, such as allowed linking roles or linking role sync rules. |
 | `/config type ...` | Manages ticket types. |
 | `/config field ...` | Manages ticket form fields. |
+| `/config option ...` | Manages the options of ticket form fields that are selection menus. |
+| `/config link_allowlist ...` | Manages the domains that links in tickets are allowed to have. |
 | `/config info ...` | Manages predefined information requests for tickets. |
 | `/config reason ...` | Manages predefined ticket action reasons. |
 

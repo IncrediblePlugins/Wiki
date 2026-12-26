@@ -2,7 +2,7 @@
 
 DiscordBridge stores per-Discord-server settings through the Discord `/config` command.
 
-Run these commands inside your Discord server, not in DMs. Use Discord's autocomplete after `/config set` to select the exact key and value type.
+Run these commands inside your Discord server, not in DMs. They require the Discord permission Administrator. Use Discord's autocomplete after `/config set` to select the exact key and value type.
 
 Non-list values are set with `/config set <setting> <value-option>`. For example:
 
@@ -23,7 +23,6 @@ List values are managed with their own command groups:
 
 | Setting | Command shape | Use it for |
 | --- | --- |
-| `administrator_role` | `/config set administrator_role role:<role>` | Allows members with this role to configure the Discord bot. Discord administrators can configure it as well. |
 | `chat_channel` | `/config set chat_channel textchannel:<channel>` | Channel used by the chat module for Discord-to-Minecraft and Minecraft-to-Discord chat. |
 | `event_channel` | `/config set event_channel textchannel:<channel>` | Channel used by the events module for server and player event messages. |
 | `player_count_channel` | `/config set player_count_channel textchannel:<channel>` | Channel whose name shows the amount of online players. |
@@ -58,6 +57,7 @@ Use the matching `remove` subcommand to remove entries from these lists.
 | `tickets_member_max_tickets` | `/config set tickets_member_max_tickets number:<amount>` | Maximum active tickets per Discord member. |
 | `tickets_deletion_time` | `/config set tickets_deletion_time time:<time>` | How long closed tickets remain before deletion. Supports `d`, `h`, `m`, and `s`. |
 | `tickets_remind_submitter` | `/config set tickets_remind_submitter boolean:<true|false>` | Whether the submitter is reminded after staff responds and the submitter has not replied. |
+| `link_allowlist` | `/config link_allowlist add domain:<domain>` | Only allows links to these domains and their subdomains in tickets. Without an entry, all links are allowed. |
 | `tickets_staff_unavailable` | `/config set tickets_staff_unavailable text:<message>` | Optional message sent when no support staff is available. |
 
 `tickets_category_open` is deprecated for new setups. Set the open category on each ticket type with `/config type upsert`.
@@ -72,6 +72,8 @@ Ticket types decide what users can open. Fields decide what the user must fill o
 | `/config type delete` | Deletes a ticket type. |
 | `/config field upsert` | Creates or updates a form field for a ticket type. |
 | `/config field delete` | Deletes a form field from a ticket type. |
+| `/config option create` | Adds an option to a form field, which turns it into a selection menu. |
+| `/config option delete` | Deletes an option from a form field. |
 | `/config info create` | Adds predefined information that staff can request from a ticket submitter. |
 | `/config info delete` | Deletes predefined requestable information. |
 | `/config reason create` | Adds a predefined reason for a ticket action, such as closing a ticket. |
@@ -79,8 +81,7 @@ Ticket types decide what users can open. Fields decide what the user must fill o
 
 # Recommended Setup Order
 
-1. Set `administrator_role`.
-2. Configure the channels and roles needed by the modules you enabled.
-3. If tickets are enabled, create ticket types and fields.
-4. Set `tickets_creation_channel` with `/config set tickets_creation_channel textchannel:<channel>` after ticket types exist, so the ticket creation message can include them.
-5. Test with a non-admin account when possible.
+1. Configure the channels and roles needed by the modules you enabled.
+2. If tickets are enabled, create ticket types and fields.
+3. Set `tickets_creation_channel` with `/config set tickets_creation_channel textchannel:<channel>` after ticket types exist, so the ticket creation message can include them.
+4. Test with a non-admin account when possible.
