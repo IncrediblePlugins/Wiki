@@ -8,7 +8,17 @@ Allows players to link their Minecraft and Discord accounts.
 2. Optional: If you want to limit who can link Minecraft accounts, add allowed roles with ``/config linking_allowed_roles add role:<role>`` in the Discord server.
 3. Optional: Give linked players Discord roles with ``/config linking_roles add ingame_permission:<permission> discord_role:<role>``. If you add a role, it will be given to existing linked players as well. This may take a while on large servers. If you remove a role, manually remove it from members if needed.
 4. Optional: Give linked players [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) groups in-game with ``/config linking_groups add discord_role:<role> ingame_group:<group>``. If you add a group, it will be given to existing linked players as well. This may take a while on large servers. If you remove a group, manually remove it from players if needed.
-5. Optional: Edit `DiscordBridge/Modules/linking.yml` for forced linking, name sync, and one-time reward commands.
+5. Optional: Edit `DiscordBridge/Modules/linking.yml`, see [Options](#options).
+
+## Options
+
+| Option in linking.yml | What it does |
+| --- | --- |
+| `kick-unlinked` | Only players with a linked account can join. The kick message contains their code and `general.invite-url` of config.yml, so set your invite there. |
+| `name-sync` | Sets the nickname on Discord to the name of the Minecraft account. The bot needs the permission Manage Nicknames. |
+| `reward-commands` | Commands executed by the console when a player links an account for the first time. If the player is offline, they're executed when the player joins. Placeholders: `{player}`, `{player_uuid}` and `{discord_id}`. |
+
+Without LuckPerms, the permissions of players are only known while they're online. Roles of `linking_roles` are then only given and removed while the player is online.
 
 ## Name Sync Exclude Users
 
@@ -30,8 +40,8 @@ Linked players can have a Discord role while they're banned in-game. Set it with
 
 | Command | What it does | Permission |
 | --- | --- | --- |
-| `/discordbridge account` | Opens the account linking menu. | none |
-| `/account` | Shortcut for `/discordbridge account`. | none |
+| `/discordbridge account` | Opens the account linking menu. | `discordbridge.command.account` |
+| `/account` | Shortcut for `/discordbridge account`. | `discordbridge.command.account` |
 | `/discordbridge account link` | Creates a Discord verification code. | `discordbridge.command.account.link` |
 | `/account link` | Shortcut for creating a Discord verification code. | `discordbridge.command.account.link` |
 | `/discordbridge account unlink` | Unlinks the player's Discord account. | `discordbridge.command.account.unlink` |

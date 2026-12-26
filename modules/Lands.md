@@ -13,14 +13,20 @@ Requires DiscordBridge and the Lands plugin to be installed.
 
 # Setup
 
-1. Optional: Execute ``/config set lands_chat_category category:<category>`` in the Discord server. Lands chat and voice channels will be created under this category via the ``/lands channel create`` and ``/nations channel create`` Discord command.
+1. Execute ``/config set lands_chat_category category:<category>`` in the Discord server. Lands chat and voice channels will be created under this category via the ``/lands channel create`` and ``/nations channel create`` Discord command. Without it, no channels can be created.
 2. Optional: Execute ``/config set lands_broadcast_channel textchannel:<channel>`` in the Discord server. Lands announcements, such as land deletions, wars, etc. will be sent there.
-3. Optional: Edit `DiscordBridge/Modules/lands.yml` to choose whether text channels, voice channels, or both can be created.
+3. Optional: Edit `DiscordBridge/Modules/lands.yml` to choose whether text channels, voice channels, or both can be created, which permissions owners and members have in them, and how many channels there can be (`channels.max`). To keep announcements ingame only, add their category to `broadcast.category-blacklist`.
 
 ## Notification Roles for Broadcast Messages
 
 Command: ``/config set lands_notify_<broadcast_category> role:<role>``\
 You must replace `broadcast_category` with a broadcast category. 
+
+# Channels of Lands and Nations
+
+* Trusted players with a linked account can see the channels. Members of a land can also see the channels of its nation.
+* Messages are forwarded between the channel and the land or nation chat ingame.
+* New messages of the inbox are sent to the channel. Important ones mention everyone who is online there (`@here`), which only notifies them if the bot has the permission Mention Everyone. The texts can be changed at `lands.inbox` in DiscordBridge/Locale/en-US_discord.yml.
 
 # Discord Commands
 

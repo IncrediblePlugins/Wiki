@@ -10,7 +10,9 @@ If you run multiple instances of DiscordBridge, Redis is recommended. Redis lets
 
 You can also run a separate bot instance on each server if you cannot use Redis. Redis is optional, but recommended for network setups.
 
-Each instance needs its own `database.redis.server-name`. If you copy the same config.yml to all servers, set the name and `master` in DiscordBridge/server-name.yml instead.
+All instances of a network need the same MySQL or MariaDB database with the same `table-prefix`, so linked accounts are known on every server.
+
+Each instance needs its own `database.redis.server-name`. The name is also used in event messages, even without Redis. If you copy the same config.yml to all servers, set the name and `master` in DiscordBridge/server-name.yml instead.
 
 # Requirements
 
@@ -19,6 +21,14 @@ Each instance needs its own `database.redis.server-name`. If you copy the same c
 * A Discord bot, which you can create for free: see [Bot](../modules/Bot.md)
 
 DiscordBridge uses SQLite by default. MySQL and MariaDB are supported as well, see `database` in config.yml.
+
+# Other Options
+
+These options are in config.yml.
+
+* `general.head-provider`: the website that provides the heads of players for messages on Discord.
+* `general.date-format`: time zone and format of dates.
+* `anonymous-stats`: whether anonymous usage statistics are collected.
 
 # Instance Setup
 

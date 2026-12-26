@@ -54,11 +54,12 @@ These commands only exist if the Lands module is enabled.
 
 # Minecraft Command Permissions
 
-Server owners decide which players receive these permissions.
+Players have these permissions by default, unless the server owner changed it.
 
 | Command | Permission |
 | --- | --- |
 | `/discordbridge help` | `discordbridge.command.help` |
+| `/discordbridge account` | `discordbridge.command.account` (also required for the commands below it) |
 | `/discordbridge account link` | `discordbridge.command.account.link` |
 | `/discordbridge account unlink` | `discordbridge.command.account.unlink` |
 | `/discordbridge invite` | `discordbridge.command.invite` |

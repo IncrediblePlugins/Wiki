@@ -13,7 +13,7 @@ Complete the following steps to set up the ticket module.
 * ``/config set tickets_member_max_tickets number:<amount>``\
   Defines maximum number of tickets per user.
 * ``/config set tickets_role_support role:<role>``\
-  Allows members with this role to see and work on all tickets.
+  **Required for private tickets.** Members with this role can see and work on all tickets. Without it, tickets get the permissions of their category, so everyone who can see the category can read them.
 * ``/config set tickets_deletion_time time:<time>``\
   Closed tickets will be deleted after a specified amount of time. Formats: d, h, m, s\
   Example: `1d`
@@ -62,7 +62,7 @@ Discord only allows five fields per form.
 ## Limit Links
 
 * Optional: ``/config link_allowlist add domain:<domain>``\
-  Messages in tickets that contain a link to another domain are removed. Without an entry, all links are allowed. Members with the Discord permission Manage Messages can always send links.
+  Messages in tickets that contain a link to another domain are removed. Without an entry, all links are allowed. Members with the support role or the Discord permission Manage Messages can always send links, except in tickets they created themselves.
 
 # Ticket Buttons
 
@@ -75,7 +75,7 @@ The first message of a ticket has buttons to work on it.
 | Request Info | Asks the submitter for more information. | Support role |
 | Details | Sends you a file with the form and the messages of the ticket. | Support role |
 
-A closed ticket has buttons to open it again or to delete it.
+A closed ticket has buttons to open it again or to delete it. Everyone who can see the ticket can use them.
 
 # Ticket Commands
 

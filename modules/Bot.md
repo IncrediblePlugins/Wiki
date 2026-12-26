@@ -13,9 +13,10 @@ You can click on the images to make them larger.
    ![Intents](https://i.imgur.com/GhPA0So.png)
 3. Required scopes: ``applications.command, bot``\
    ![Scopes](https://i.imgur.com/N7UdnBY.png)
-4. The bot needs the following bot permissions: Manage Channels, Manage Roles, Manage Webhooks, Read Messages/View Channels, Send Messages, Manage Messages, Embed Links, Attach Files, Read Message History, Add Reactions\
+4. The bot needs the following bot permissions: Manage Channels, Manage Roles, Manage Nicknames, Manage Webhooks, Read Messages/View Channels, Send Messages, Manage Messages, Embed Links, Attach Files, Read Message History, Add Reactions\
    ![Permissions](https://i.imgur.com/RjCCYCK.png)\
-   Alternatively you can use the following URL to add the bot with the required permissions. Replace ``CLIENT_ID`` with your bot's client ID: [Invite Link](https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2952916048&scope=bot+applications.commands)
+   Manage Nicknames is missing in the picture. It's only needed for the name sync of the [Linking](Linking.md) module.\
+   Alternatively you can use the following URL to add the bot with the required permissions. Replace ``CLIENT_ID`` with your bot's client ID: [Invite Link](https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=3087133776&scope=bot+applications.commands)
 5. Copy the bot token and paste it at the ``token`` option in DiscordBridge/Modules/bot.yml.
 6. Turn off `Public Bot` in the developer portal, so nobody else can add your bot to their own Discord server.
 7. Restart the server. Slash commands are registered after the bot logs in.
@@ -25,6 +26,11 @@ You can click on the images to make them larger.
 Edit `general.status` in DiscordBridge/Modules/bot.yml to choose how Discord displays the status of the bot: `CUSTOM` (only the text), `PLAYING`, `WATCHING` or `LISTENING`. The text is the option `status` in DiscordBridge/Locale/en-US_discord.yml. It can contain PlaceholderAPI placeholders, and `{online}` and `{max}` for the players of all your servers.
 
 If you use [Lands](Lands.md), new Lands announcements are shown as the status for a few minutes. Disable `general.status.lands-announcement` if you don't want this.
+
+# Messages of the Bot
+
+* `general.embed-color` in DiscordBridge/Modules/bot.yml changes the color of the messages.
+* `webhooks.default` changes the name and avatar of messages that don't belong to a player, such as server started or Lands announcements.
 
 # Player Count Channel
 
@@ -45,7 +51,7 @@ Sends the log of the Minecraft server that runs the bot to a text channel. It's 
 4. Optional: Change which messages are sent at `console.min-level`. By default, only warnings and errors are sent.
 5. Restart the server.
 
-Messages of DiscordBridge itself are never sent, as sending them could cause new ones.
+Messages of DiscordBridge itself are never sent, as sending them could cause new ones. To leave out messages of other plugins, add their loggers at `console.exclude-loggers`.
 
 # Multiple Servers
 
@@ -58,7 +64,7 @@ Without Redis, each server can run its own bot instance.
 | Command | What it does |
 | --- | --- |
 | `/config` | Configures DiscordBridge settings for the current Discord server. |
-| `/online` | Shows online Minecraft players. |
+| `/online` | Shows online Minecraft players. Vanished players are included, also in the player count. |
 
 # Ingame Commands
 
@@ -82,7 +88,7 @@ Example usage:
 * ``%discordbridge_module_bot_server_1234567891012131415_members_amount%`` -> Returns the amount of members on the server with the ID ``1234567891012131415``.
   
 `%discordbridge_module_bot_server_<server>_boosters_amount%`\
-Returns the amount of guild boosters.
+Returns the amount of boosts. A member can boost a server several times.
 
 `%discordbridge_module_bot_server_<server>_boosters_contains_<userId>%`\
 Returns whether user with the ID ``<userId>`` has boosted the server or any server if ``<server>`` equals ``total``.
