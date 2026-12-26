@@ -19,7 +19,7 @@ Allows you to forward chat in-game to Discord and vice versa.
 | `forward.discord.bots` | Whether messages from other Discord bots are forwarded. |
 | `forward.minecraft.enabled` | Whether Minecraft chat is sent to Discord. |
 | `forward.minecraft.ignore-cancelled` | Whether DiscordBridge should still forward chat events cancelled by another chat plugin. |
-| `forward.minecraft.mentions` | Whether players can write `@name` to mention an online player on Discord. Only works if that player has linked their account. |
+| `forward.minecraft.mentions` | Whether players can write `@name` to mention an online player on Discord. Only works if that player has linked their account. Vanished players of the same server can't be mentioned, those of other servers in your network can. |
 
 # Threads, Answers and Files
 
