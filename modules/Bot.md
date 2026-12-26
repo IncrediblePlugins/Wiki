@@ -17,7 +17,8 @@ You can click on the images to make them larger.
    ![Permissions](https://i.imgur.com/RjCCYCK.png)\
    Alternatively you can use the following URL to add the bot with the required permissions. Replace ``CLIENT_ID`` with your bot's client ID: [Invite Link](https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2952916048&scope=bot+applications.commands)
 5. Copy the bot token and paste it at the ``token`` option in DiscordBridge/Modules/bot.yml.
-6. Restart the server. Slash commands are registered after the bot logs in.
+6. Turn off `Public Bot` in the developer portal, so nobody else can add your bot to their own Discord server.
+7. Restart the server. Slash commands are registered after the bot logs in.
 
 # Status
 
@@ -37,8 +38,12 @@ The bot needs the permission Manage Channels.
 Sends the log of the Minecraft server that runs the bot to a text channel. It's not possible to execute commands from there.
 
 1. Create a channel that only your team can see. The log can contain IP addresses, private messages and the codes for linking an account.
-2. Execute ``/config set console_channel textchannel:<channel>`` in your Discord server.
-3. Optional: Edit `console` in DiscordBridge/Modules/bot.yml. By default, only warnings and errors are sent.
+2. Enable the developer mode in Discord, right-click the channel and copy its ID.
+3. Paste it at `console.channel-id` in DiscordBridge/Modules/bot.yml.
+4. Optional: Change which messages are sent at `console.min-level`. By default, only warnings and errors are sent.
+5. Restart the server.
+
+Messages of DiscordBridge itself are never sent, as sending them could cause new ones.
 
 # Multiple Servers
 

@@ -20,7 +20,10 @@ Linked players can have a Discord role while they're banned in-game. Set it with
 
 * Use a role only for this: DiscordBridge removes it from all linked players who aren't banned.
 * The bot needs the permission Manage Roles, and its own role has to be above this one.
-* The ban list of the Minecraft server that runs the bot is used, and checked every minute. Bans of plugins that have their own ban list aren't recognized.
+* The bans of the Minecraft server that runs the bot are used, and checked every minute.
+* Besides the ban list of Minecraft, [LiteBans](https://www.spigotmc.org/resources/litebans.3715/) is supported. A player has the role as long as at least one of them has a ban. Bans of other plugins with their own ban list aren't recognized.
+* LiteBans has to be installed on the Minecraft server that runs the bot. If you only have it on your proxy, install it on this server too and connect both to the same database. Bans that are limited to other servers don't count, and IP bans only count for the player they were created for.
+* If you change or unset the role, remove the old one from members manually.
 * Users keep the role if they unlink their account. Remove it manually in this case.
 
 # Minecraft Commands

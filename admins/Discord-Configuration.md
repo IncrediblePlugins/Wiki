@@ -27,7 +27,6 @@ List values are managed with their own command groups:
 | `chat_channel` | `/config set chat_channel textchannel:<channel>` | Channel used by the chat module for Discord-to-Minecraft and Minecraft-to-Discord chat. |
 | `event_channel` | `/config set event_channel textchannel:<channel>` | Channel used by the events module for server and player event messages. |
 | `player_count_channel` | `/config set player_count_channel textchannel:<channel>` | Channel whose name shows the amount of online players. |
-| `console_channel` | `/config set console_channel textchannel:<channel>` | Private channel for the log of the Minecraft server. |
 
 # Linking Settings
 

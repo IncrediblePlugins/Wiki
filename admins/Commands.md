@@ -11,10 +11,22 @@ Most `/discordbridge admin` subcommands use the permission format `discordbridge
 | `/discordbridge admin reload` | Reloads configuration and messages. Options marked as requiring restart still need a restart. | `discordbridge.admin.command.reload` |
 | `/discordbridge admin about` | Shows plugin information. | `discordbridge.admin.command.about` |
 | `/discordbridge admin modules` | Lists enabled DiscordBridge modules. | `discordbridge.admin.command.modules` |
-| `/discordbridge admin database backup` | Creates a backup of the database in the folder DiscordBridge/Backups. | `discordbridge.admin.command` |
+| `/discordbridge admin database backup` | Creates a backup of the database in the folder DiscordBridge/Data/Backups. | `discordbridge.admin.command` |
 | `/discordbridge admin database restore <backup>` | Replaces all data with a backup and restarts the server. With MySQL and MariaDB, the database has to be empty. | `discordbridge.admin.command` |
 
 Backups are also created every day and before an update. Change the time and how many are kept at `database.backup` in config.yml.
+
+## Restore a Backup
+
+With SQLite, execute the command. The previous database file is kept.
+
+With MySQL and MariaDB, a backup is only restored into an empty database, so nothing is overwritten by accident:
+
+1. Stop all Minecraft servers that use this database.
+2. Rename the tables of DiscordBridge, or delete them if you don't need them anymore. They start with `discordbridge_`, unless you changed `table-prefix` in config.yml.
+3. Start one server. DiscordBridge creates new tables.
+4. Execute `/discordbridge admin database restore <backup>` on it. The server restarts.
+5. Start the other servers.
 
 The `/discord` alias may also be available, depending on your server setup.
 
