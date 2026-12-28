@@ -43,7 +43,7 @@ Permission:
 
 `lands.command.map`
 
-The locale message must contain the matching placeholder, such as `{dynmap}`, `{bluemap}`, `{squaremap}`, or `{pl3xmap}`.
+The locale message `map.link` shows the link with `<v:link>`, the first active map that has a link. To show the link of a specific map, use `<v:dynmap>`, `<v:bluemap>`, `<v:squaremap>`, or `<v:pl3xmap>`.
 
 # Dynmap
 
@@ -86,7 +86,7 @@ If claims do not appear:
 * Check console logs for integration startup messages.
 * Make sure Lands and the map plugin versions are compatible.
 
-If `/lands map link` is missing or empty:
+If `/lands map link` says that the feature is disabled or shows no link:
 
 * Set a `link` for the active map integration.
-* Make sure the locale `map.link` message includes the matching placeholder.
+* Make sure the locale `map.link` message includes `<v:link>` or the placeholder of the map.
