@@ -49,7 +49,7 @@ You can [apply custom model data](https://wiki.incredibleplugins.com/general/men
 
 **Things to know:**
 
-* Costs are paid in whole items. Decimals are dropped, so a cost of `12.5` takes 12 items.
+* Costs are paid in whole items. Decimals are dropped, so a cost of `12.5` takes 12 items. When claiming several chunks at once, they are dropped for each chunk, so the chunks cost the same as if they were claimed one by one.
 * If `general.eco-format.normal` is unchanged, amounts are shown with the currency item's name, or its type if it has no name (`5 GOLD INGOT`). Set your own format to change that, for example `'# gold ingot(s)'`. With experience economy, the unchanged format shows `5 experience`.
 * Taxes and upkeep are disabled with the item currency, Lands logs a warning on startup if they're enabled.
 * With land banks enabled, deposits take the items from the player's inventory and the land keeps the amount. Rent payments always go to the land bank.
