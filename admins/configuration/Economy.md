@@ -178,7 +178,7 @@ There are three separate values per chunk:
 
 The tax of a nation is set when the nation is created, to the value of `upkeep.per-chunk` in `config.yml` at that time. Changing the config later doesn't change it. The nation can edit its tax in the nation menu (`/nations`), but not shortly before the next collection (`economic.interval.change-cooldown_time`).
 
-Vassal lands pay a separate vassal tax, which starts with the nation upkeep per chunk (or `taxes.vassal.min`, if that's higher).
+Vassal lands pay a separate vassal tax. For new nations, it starts with the nation upkeep per chunk (or `taxes.vassal.min`, if that's higher).
 
 # Rent and Sell Payments
 
