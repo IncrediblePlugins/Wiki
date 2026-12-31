@@ -139,7 +139,7 @@ Land upkeep is configured in `features.upkeep` and `upkeep`.
 Important options:
 
 * `features.upkeep`: enables land upkeep.
-* `upkeep.per-chunk`: upkeep cost per claimed chunk.
+* `upkeep.per-chunk`: upkeep cost per claimed chunk, for lands without a nation. New nations also start with this value as their tax.
 * `upkeep.flat`: flat upkeep every land pays on top of the per-chunk cost (also if it has no claims). Useful to discourage tiny one-chunk lands. If `upkeep.unclaim` is enabled, a missing flat amount unclaims chunks like missing per-chunk upkeep.
 * `upkeep.unclaim`: unclaim chunks if the land cannot pay.
 * `upkeep.nopay_time`: grace period for newly created lands.
@@ -164,7 +164,21 @@ Important options:
 * `upkeep.delete-nation`: delete the nation if it cannot pay upkeep.
 * `upkeep.nopay_time`: grace period for newly created nations.
 
-When a land is part of a nation, it can pay taxes to the nation instead of paying land upkeep directly to the server. The nation can then pay nation upkeep to the server.
+When a land is part of a nation, it pays taxes to the nation instead of paying land upkeep to the server. The nation can then pay nation upkeep to the server. The capital doesn't pay taxes.
+
+## Changed the upkeep, but the old value is still shown?
+
+There are three separate values per chunk:
+
+| Who pays | Value |
+| --- | --- |
+| Lands without a nation | `upkeep.per-chunk` in `config.yml` |
+| Lands in a nation | The tax of their nation |
+| Nations | `upkeep.per-chunk` in `Modules/Nations/nations.yml` |
+
+The tax of a nation is set when the nation is created, to the value of `upkeep.per-chunk` in `config.yml` at that time. Changing the config later doesn't change it. The nation can edit its tax in the nation menu (`/nations`), but not shortly before the next collection (`economic.interval.change-cooldown_time`).
+
+Vassal lands pay a separate vassal tax, which starts with the nation upkeep per chunk (or `taxes.vassal.min`, if that's higher).
 
 # Rent and Sell Payments
 
