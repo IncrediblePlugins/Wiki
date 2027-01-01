@@ -62,7 +62,7 @@ land:
 * `ender-pearl-reset`: when a tagged player lands with an ender pearl, the full `tag_time` starts again for them and
   their opponents, so they can't use ender pearls to wait until the tag ends. Ender pearls that are denied, for example
   by the land, don't count. Servers that were set up before Lands 9.9.0 have this option turned off after the update:
-  set it to `true` to use it.
+  set it to `true` to use it. This option has no effect on Folia.
 
 ## Other combat options
 
