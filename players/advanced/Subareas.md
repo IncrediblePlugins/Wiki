@@ -54,6 +54,25 @@ A new subarea starts with the roles of the default area. After that, its roles, 
 
 This is useful when one player should build in a farm but not open storage, or when a tenant should only control their rented room.
 
+# Enter Message
+
+A subarea can have its own message for players who enter it. Open the area menu, choose **Area Settings** and then **Enter Message**. Left click sets the message, right click removes it.
+
+Players see the name of the subarea with the message below it. You can use these placeholders:
+
+| Placeholder | Value |
+|---|---|
+| `%owner%` | The owner of the subarea. If it's rented or sold, that's the tenant or buyer. |
+| `%player%` | The player who enters. |
+| `%level%` | The level of the land. |
+| `%nation%` | The nation of the land. |
+
+For example, `%owner%'s base` shows whose base it is.
+
+Without its own message, a subarea uses the message of the land. That one is only shown when a player enters the land, not when they walk between its areas. If the land hides its enter message, those of its subareas are hidden too.
+
+The message can't be changed while the subarea is rented or sold.
+
 # Rentals
 
 Subareas can be rented or sold if your server has rentals enabled.
