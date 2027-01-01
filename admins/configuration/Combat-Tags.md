@@ -17,7 +17,7 @@ settings in `wars.yml`.
   respawn anchors that explode, or lightning from a trident with Channeling.
 * Both players must be in survival mode. Players in creative, adventure or spectator mode aren't tagged.
 * The tag lasts for the configured time (`tag_time`) after the last hit between the two players. Every hit between them
-  starts the time again.
+  starts the time again. Landing with an ender pearl does too, see `ender-pearl-reset` below.
 * A player can be in combat with several players at once. The tag ends when the time of the last of them has run out.
 * While tagged, a boss bar shows the time that is left.
 
@@ -44,6 +44,8 @@ land:
       deny-teleport: true
       # Disable flying while having a combat tag?
       disable-fly: true
+      # Restart the combat tag if a tagged player lands with an ender pearl?
+      ender-pearl-reset: true
 ```
 
 * `tag_time`: set it to `0s` to disable combat tags. Players can then only fight where the land (or the wilderness)
@@ -57,6 +59,10 @@ land:
 * `deny-teleport`: tagged players can't teleport, for example with `/lands spawn` or commands of other plugins.
   Ender pearls and chorus fruit still work. The message tells the player how long they have to wait.
 * `disable-fly`: players in survival mode who are flying stop flying when they get tagged.
+* `ender-pearl-reset`: when a tagged player lands with an ender pearl, the full `tag_time` starts again for them and
+  their opponents, so they can't use ender pearls to wait until the tag ends. Ender pearls that are denied, for example
+  by the land, don't count. Servers that were set up before Lands 9.9.0 have this option turned off after the update:
+  set it to `true` to use it.
 
 ## Other combat options
 
